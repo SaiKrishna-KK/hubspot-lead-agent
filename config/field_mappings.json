@@ -1,0 +1,63 @@
+{
+  "description": "Configuration for mapping extracted lead fields to HubSpot properties. This allows easy customization for different client portals without code changes.",
+  "version": "1.0",
+  "mappings": {
+    "contact": {
+      "standard_fields": {
+        "email": "email",
+        "firstname": "firstname",
+        "lastname": "lastname",
+        "company": "company",
+        "phone": "phone"
+      },
+      "custom_fields": {
+        "lead_score": "lead_score",
+        "timeline": "timeline",
+        "budget": "budget",
+        "lead_status": "hs_lead_status",
+        "intent": "lead_intent",
+        "urgency": "lead_urgency",
+        "pain_points": "pain_points",
+        "requested_services": "requested_services"
+      }
+    },
+    "deal": {
+      "standard_fields": {
+        "dealname": "dealname",
+        "dealstage": "dealstage",
+        "pipeline": "pipeline",
+        "amount": "amount"
+      },
+      "custom_fields": {
+        "lead_score": "lead_score",
+        "deal_source": "deal_source"
+      }
+    }
+  },
+  "status_mapping": {
+    "intent_to_status": {
+      "sales": "NEW",
+      "support": "OPEN",
+      "partnership": "IN_PROGRESS",
+      "spam": "UNQUALIFIED"
+    }
+  },
+  "priority_mapping": {
+    "urgency_to_priority": {
+      "critical": "HIGH",
+      "high": "HIGH",
+      "medium": "MEDIUM",
+      "low": "LOW"
+    }
+  },
+  "deal_thresholds": {
+    "min_score_for_deal": 50,
+    "qualified_intents": ["sales"]
+  },
+  "notes": [
+    "To use custom HubSpot properties, ensure they exist in your portal before enabling",
+    "Standard fields (email, firstname, etc.) are available in all HubSpot portals",
+    "Modify intent_to_status mapping to align with your lead lifecycle stages",
+    "Adjust min_score_for_deal threshold based on your qualification criteria"
+  ]
+}

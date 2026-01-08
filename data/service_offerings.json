@@ -1,0 +1,74 @@
+[
+  {
+    "id": "hubspot-implementation",
+    "title": "HubSpot Implementation & Onboarding",
+    "description": "Full-service HubSpot implementation including portal setup, data migration, custom properties configuration, workflow automation, and team training. We specialize in migrating from legacy CRMs like Salesforce, ensuring data integrity and minimal disruption.",
+    "keywords": ["implementation", "onboarding", "setup", "migration", "data migration", "crm migration", "portal setup"]
+  },
+  {
+    "id": "marketing-automation",
+    "title": "Marketing Automation & Campaign Management",
+    "description": "Design and build sophisticated marketing automation workflows including lead nurturing sequences, email campaigns, lead scoring models, and multi-channel campaign orchestration. We create personalized customer journeys that drive engagement and conversion.",
+    "keywords": ["marketing automation", "email campaigns", "lead nurturing", "workflows", "lead scoring", "campaigns", "drip campaigns"]
+  },
+  {
+    "id": "sales-enablement",
+    "title": "Sales Enablement & Revenue Operations",
+    "description": "Optimize your sales process with custom pipeline configuration, deal stage automation, sales sequences, meeting scheduling tools, and reporting dashboards. We align marketing and sales teams to drive predictable revenue growth.",
+    "keywords": ["sales enablement", "revenue operations", "revops", "pipeline", "sales process", "deal tracking", "sales automation"]
+  },
+  {
+    "id": "custom-integrations",
+    "title": "Custom Integrations & API Development",
+    "description": "Build custom integrations between HubSpot and your tech stack including ERPs, billing systems, customer success platforms, and proprietary tools. We leverage HubSpot APIs, webhooks, and middleware solutions to create seamless data flow.",
+    "keywords": ["integrations", "api", "custom development", "webhooks", "middleware", "data sync", "third-party integration"]
+  },
+  {
+    "id": "reporting-analytics",
+    "title": "Reporting & Analytics",
+    "description": "Create executive dashboards, custom reports, and attribution models that provide actionable insights. We implement advanced analytics including multi-touch attribution, ROI tracking, and predictive lead scoring using HubSpot's reporting tools and custom data visualization.",
+    "keywords": ["reporting", "analytics", "dashboards", "attribution", "roi", "metrics", "data visualization", "insights"]
+  },
+  {
+    "id": "crm-optimization",
+    "title": "CRM Optimization & Health Checks",
+    "description": "Audit your existing HubSpot portal to identify inefficiencies, data quality issues, and optimization opportunities. We provide comprehensive health checks, cleanup services, and ongoing optimization to ensure your CRM supports business growth.",
+    "keywords": ["optimization", "audit", "health check", "cleanup", "data quality", "crm audit", "portal optimization"]
+  },
+  {
+    "id": "content-strategy",
+    "title": "Content Strategy & SEO",
+    "description": "Develop data-driven content strategies leveraging HubSpot's CMS, SEO tools, and content analytics. We create pillar-cluster content models, optimize for search, and build content workflows that attract and convert ideal customers.",
+    "keywords": ["content strategy", "seo", "cms", "content marketing", "blogging", "pillar pages", "content optimization"]
+  },
+  {
+    "id": "service-hub",
+    "title": "Customer Service & Support Portal Setup",
+    "description": "Implement HubSpot Service Hub including ticketing systems, knowledge bases, customer feedback surveys, and support automation. We create seamless handoffs from sales to support and enable proactive customer success.",
+    "keywords": ["service hub", "customer service", "support", "ticketing", "knowledge base", "customer success", "help desk"]
+  },
+  {
+    "id": "training-enablement",
+    "title": "HubSpot Training & Certification",
+    "description": "Comprehensive training programs for marketing, sales, and service teams. We offer role-based training, certification preparation, and ongoing enablement to ensure your team maximizes HubSpot's capabilities.",
+    "keywords": ["training", "certification", "enablement", "education", "workshops", "team training", "user adoption"]
+  },
+  {
+    "id": "ecommerce-integration",
+    "title": "E-commerce Integration & Automation",
+    "description": "Connect your e-commerce platform (Shopify, WooCommerce, BigCommerce) with HubSpot for unified customer data, abandoned cart workflows, post-purchase automation, and revenue attribution. Drive repeat purchases with personalized marketing.",
+    "keywords": ["ecommerce", "shopify", "woocommerce", "online store", "cart abandonment", "product catalog", "commerce"]
+  },
+  {
+    "id": "abm-strategy",
+    "title": "Account-Based Marketing (ABM)",
+    "description": "Implement ABM strategies using HubSpot's target account features, personalized content, account-level reporting, and multi-stakeholder engagement tracking. Perfect for B2B companies targeting enterprise accounts.",
+    "keywords": ["abm", "account-based marketing", "target accounts", "enterprise", "b2b marketing", "account engagement"]
+  },
+  {
+    "id": "growth-driven-design",
+    "title": "Growth-Driven Website Design",
+    "description": "Build high-performance websites on HubSpot CMS using growth-driven design methodology. We create conversion-optimized sites with continuous testing, iteration, and improvement based on real user data.",
+    "keywords": ["website design", "cms", "web development", "growth-driven design", "landing pages", "conversion optimization", "website"]
+  }
+]
